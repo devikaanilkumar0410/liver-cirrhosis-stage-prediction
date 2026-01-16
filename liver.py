@@ -9,7 +9,7 @@ labelencoders = dict(zip(cat_cols, labelencoders))
 scaler = pickle.load(open('scaler_liver1.sav','rb'))
 model = pickle.load(open('model_liver1.sav','rb'))
 
-st.title("🫀 Liver Cirrhosis Stage Prediction")
+st.title("Liver Cirrhosis Stage Prediction")
 img = Image.open("liverimg.avif")
 col1, col2, col3 = st.columns([1.5, 2, 1.5])
 
